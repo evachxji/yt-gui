@@ -1,0 +1,43 @@
+# Rust build output
+/target/
+**/*.rs.bk
+*.pdb
+
+# Packaged application
+/dist/
+
+# Local runtime binaries (required for building and packaging)
+/ffmpeg.exe
+/yt-dlp.exe
+/yt-dlp.exe.bak
+/yt-dlp.exe.new
+/node/
+
+# Logs and local validation artifacts
+/logs/
+/evidence/
+*.log
+
+# Downloaded media and partial downloads
+*.mp4
+*.mkv
+*.webm
+*.mp3
+*.m4a
+*.part
+*.ytdl
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.cookies.txt
+cookies.txt
+
+# Editors and operating systems
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
